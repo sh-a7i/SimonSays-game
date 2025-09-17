@@ -1,0 +1,92 @@
+body{
+    text-align:center;
+    font-family: "Quantico", sans-serif;
+}
+
+#full{
+    display:flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    height:480px;
+    width:480px;
+    margin: 0 auto;
+    border-radius:50%;
+    background-color:#F1E9DA;
+    box-shadow: 2px 2px 20px rgb(212, 212, 212);
+}
+
+.score{
+    height:40px;
+    width:110px;
+    border:4.5px solid black;
+    border-radius: 5%;
+    background-color:#94c900 ;
+    margin:1rem;
+    font-weight: 800;
+    font-size: larger;
+    
+}
+#main{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-content: center;
+    /* height:480px;
+    width:480px;
+    margin: 0 auto; */
+    /* border:5px solid black; */
+    /* border-radius:50%;
+    background-color:#F1E9DA; */
+}
+.icon{
+    height: 157px;
+    width:157px;
+    /* border:5px solid black; */
+    border-radius: 20%;
+    color:white;
+    margin:0.4rem 0.5rem 0.85rem 0.5rem;
+    box-shadow: 1px 1px 5px black;
+}
+
+.red{
+    background-color:#c90634;
+}
+.green{
+    background-color:#63aac0;
+}
+.orange{
+    background-color:#f99b45;
+}
+.purple{
+    background-color:#7b00ff;
+}
+
+
+.flash{
+  background-color: white;
+}
+
+.userflash{
+    background-color: #cdeac7;
+}  
+
+.gameOverScreen{
+    background-color: red;
+}
+
+.highscore{
+    position: absolute;
+    top:20px;
+    right:100px;
+    /* border: 2px solid black; */
+    
+    box-shadow: 1px 0px 10px rgb(157, 157, 157);
+    background-color: #c3e0e5;
+    height: 40px;
+    width:250px;
+}
+
+.header{
+    font-weight: 400;
+}
